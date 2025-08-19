@@ -1,41 +1,34 @@
 <template>
   <div class="hello">
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+  />
     <h1>{{ msg }}</h1>
-    <p>
-      For a guide and recipes on how to configure / customize this project,<br>
-      check out the
-      <a href="https://cli.vuejs.org" target="_blank" rel="noopener">vue-cli documentation</a>.
-    </p>
-    <h3>Installed CLI Plugins</h3>
-    <ul>
-      <li><a href="https://github.com/vuejs/vue-cli/tree/dev/packages/%40vue/cli-plugin-babel" target="_blank" rel="noopener">babel</a></li>
-      <li><a href="https://github.com/vuejs/vue-cli/tree/dev/packages/%40vue/cli-plugin-eslint" target="_blank" rel="noopener">eslint</a></li>
-    </ul>
-    <h3>Essential Links</h3>
-    <ul>
-      <li><a href="https://vuejs.org" target="_blank" rel="noopener">Core Docs</a></li>
-      <li><a href="https://forum.vuejs.org" target="_blank" rel="noopener">Forum</a></li>
-      <li><a href="https://chat.vuejs.org" target="_blank" rel="noopener">Community Chat</a></li>
-      <li><a href="https://twitter.com/vuejs" target="_blank" rel="noopener">Twitter</a></li>
-      <li><a href="https://news.vuejs.org" target="_blank" rel="noopener">News</a></li>
-    </ul>
-    <h3>Ecosystem</h3>
-    <ul>
-      <li><a href="https://router.vuejs.org" target="_blank" rel="noopener">vue-router</a></li>
-      <li><a href="https://vuex.vuejs.org" target="_blank" rel="noopener">vuex</a></li>
-      <li><a href="https://github.com/vuejs/vue-devtools#vue-devtools" target="_blank" rel="noopener">vue-devtools</a></li>
-      <li><a href="https://vue-loader.vuejs.org" target="_blank" rel="noopener">vue-loader</a></li>
-      <li><a href="https://github.com/vuejs/awesome-vue" target="_blank" rel="noopener">awesome-vue</a></li>
-    </ul>
+  
+    <h3>EXAMEN PREVIO AL EXAMEN</h3>
+    <h5 class="animate__animated animate__bounce">brenda lucero soto mendoza</h5>
+    <form>
+          <div class="mb-3">
+          <div class="caja-texto">
+   
+          <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+          </div>
+          </div>
+<button type="button" @click="mostrarMensaje =!mostrarMensaje" class="btn btn-outline-warning">VISUALIZAR</button> 
+<p v-if="mostrarMensaje">ESTE ES UNA PRUEVA AL EXAMEN</p>    <!--muestra eszte parrafo solo si mostrar mensaje es true--> 
+</form>
   </div>
-</template>
+            </template>
 
 <script>
 export default {
   name: 'HelloWorld',
-  props: {
-    msg: String
-  }
+  data(){
+    return{
+      mostrarMensaje:false,
+ }
+}
 }
 </script>
 
@@ -53,6 +46,13 @@ li {
   margin: 0 10px;
 }
 a {
-  color: #42b983;
+  color: hwb(64 2% 0%);
+}
+.caja-texto{
+margin: auto;
+border:3px solid;
+  width: 30%;
+
 }
 </style>
+git remote add origin https://github.com/luzma125/ejercicio2.git
